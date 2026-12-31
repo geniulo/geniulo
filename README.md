@@ -7,10 +7,10 @@
 <p align="center">**你的终端里的编程天才 · 一个开源的 AI 编程搭档**</p>
 
 <p align="center">  
-  [\<img alt="license" src="https://img.shields.io/badge/license-MIT-blue.svg" />](#)  
-  [\<img alt="node" src="https://img.shields.io/badge/node-%E2%89%A520-brightgreen" />](#)  
-  [\<img alt="platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey" />](#)  
-  [\<img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-pink.svg" />](#)  
+  [\<img alt="license" src="https://img.shields.io/badge/license-MIT-blue.svg" />](https://github.com/geniulo/geniulo/blob/main/LICENSE)  
+  [\<img alt="node" src="https://img.shields.io/badge/node-%E2%89%A520-brightgreen" />](https://github.com/geniulo/geniulo)  
+  [\<img alt="platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey" />](https://github.com/geniulo/geniulo)  
+  [\<img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-pink.svg" />](https://github.com/geniulo/geniulo/pulls)  
 </p>
 
 ---
@@ -56,7 +56,7 @@ npx geniulo
 npm install -g geniulo
 
 # 方式三：从源码构建
-git clone https://github.com/your-org/geniulo.git
+git clone https://github.com/geniulo/geniulo.git
 cd geniulo && pnpm install && pnpm build && pnpm link --global
 ```
 
@@ -158,7 +158,7 @@ geniulo/
 欢迎任何形式的参与：报 bug、提需求、改文档、写技能包。
 
 ```bash
-git clone https://github.com/your-org/geniulo.git
+git clone https://github.com/geniulo/geniulo.git
 cd geniulo
 pnpm install
 pnpm dev        # 本地热重载
