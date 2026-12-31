@@ -1,5 +1,5 @@
 <p align="center">  
-  <img src="assets/logo.svg" alt="Geniulo logo" width="120" />  
+  <img src="logo.svg" alt="Geniulo logo" width="120" />  
 </p>
 
 <h1 align="center">Geniulo</h1>
